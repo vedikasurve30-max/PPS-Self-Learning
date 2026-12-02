@@ -11,7 +11,7 @@ Branch / Department: CSE(AIML)
 
 Academic Year: 2026-2027
 
-GitHub: 
+GitHub: https://github.com/vedikasurve30-max/PPS-Self-Learning/tree/main
 
 📁 Repository Structure
 
