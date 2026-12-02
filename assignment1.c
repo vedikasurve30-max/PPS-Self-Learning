@@ -1,9 +1,8 @@
 
-“Analyze this C code, find any hidden bugs or errors, explain why they occur, and show me the corrected code.” This report documents the three supplied snippets, explains each bug, and gives corrected versions with sample output previews.
 
 Snippet A: Syntax and input handling 
 
-What was wrong: The declaration int age lacks a semicolon, so the source does not compile. Also, scanf("%d", age) passes the integer value as if it were an address. scanf must receive &age so it can store the input. The corrected version checks scanf’s return value before using the variable. 
+What was wrong: The declaration int age lacks a semicolon, so the source does not compile. Also, scanf("%d", age) passes the integer value as if it were an address. scanf must receive &age so it can store the input. The corrected version checks scanfâ€™s return value before using the variable. 
 
 Corrected code:
 
