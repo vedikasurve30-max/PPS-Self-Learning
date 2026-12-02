@@ -10,12 +10,13 @@ This repository contains my self-learning activities, C programming assignments,
 
 ## 👨‍🎓 Student Details
 
-- **Student Name:** [Enter Your Full Name]
+- **Student Name:**[Vedika Suresh Surve]
 - **Course Name:** Programming Through Problem Solving (PPS)
-- **Branch / Department:** [Enter Your Branch]
+- **Branch / Department:** [AI-ML]
 - **Year:** First Year
-- **Division:** [Enter Your Division]
-- **Academic Year:** [Enter Your Academic Year]
+- **Division:** [F]
+- **Academic Year:** [2026-27]
+-**Roll no:**[101]
 
 ---
 
