@@ -16,7 +16,7 @@ This repository contains my self-learning activities, C programming assignments,
 - **Year:** First Year
 - **Division:** [F]
 - **Academic Year:** [2026-27]
--**Roll no:**[101]
+- **Roll no:**[101]
 
 ---
 
