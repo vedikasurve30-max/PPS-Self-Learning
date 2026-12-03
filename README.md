@@ -13,16 +13,19 @@ Academic Year: 2026-2027
 
 GitHub: https://github.com/vedikasurve30-max/PPS-Self-Learning/tree/main
 
-📁 Repository Structure
+ 
+## 📂 Repository Structure
 
-•(assignment1_a.c) - Syntax error fix (missing ; and &)
+- `assignment1_a.c` - Syntax error fix
+- `assignment1_b.c` - Logical error fix
+- `assignment1_c.c` - Infinite loop fix
+- `assignment2.c` - Basic File I/O
+- `assignment3.c` - Multiple Student Records
+- `assignment5.c` - AI-commented version
+ 
 
-•(assignment1_b.c) - Logical error fix (= vs >=)
 
-•(assignment1_c.c) - Infinite loop fix (count++ -> count--)
+## ▶️ How to Run
 
-•(assignment2.c) - Basic File I/O (Write & Read)
-
-•(assignment3.c) - Multiple Student Records Handling via Loops
-
-•(assignment5.c) - AI-commented version of Assignment 3 
+    gcc assignment2.c -o assignment2
+    ./assignment2
