@@ -25,4 +25,4 @@ GitHub: https://github.com/vedikasurve30-max/PPS-Self-Learning/tree/main
 
 •(assignment3.c) - Multiple Student Records Handling via Loops
 
-•(assignment5.c) - AI-commented version of Assignment 3
+•(assignment5.c) - AI-commented version of Assignment 3 
